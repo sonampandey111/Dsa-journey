@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/sonampandey111/Dsa-journey/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sonampandey111/Dsa-journey/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/sonampandey111/Dsa-journey/tree/master/3364-minimum-positive-sum-subarray) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sonampandey111/Dsa-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sonampandey111/Dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/sonampandey111/Dsa-journey/tree/master/0509-fibonacci-number) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sonampandey111/Dsa-journey/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Memoization
 |  |
 | ------- |
